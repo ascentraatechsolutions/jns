@@ -1,0 +1,6 @@
+{
+  "watch": ["vite.config.ts", "tsconfig.json", "index.html", "package.json", ".env*"],
+  "ext": "*",
+  "delay": 800,
+  "exec": "vite"
+}

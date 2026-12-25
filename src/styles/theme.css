@@ -1,0 +1,28 @@
+/* Brand tokens. Blues and green are sampled from the supplied logo artwork. */
+@theme {
+  --color-brand: #0872c6;
+  --color-brand-dark: #065a9d;
+  --color-cyan: #079fd3;
+  --color-green: #84ba36;
+  --color-green-dark: #4d7a14;
+  --color-navy: #102b46;
+  --color-navy-deep: #0a1f35;
+  --color-body: #435466;
+  --color-muted: #5f7183;
+  --color-light: #f4f7fa;
+  --color-line: #dfe7ee;
+
+  --font-sans: 'Manrope Variable', 'Manrope', sans-serif;
+
+  /* Restrained corners across the whole site. */
+  --radius-md: 0.25rem;
+  --radius-lg: 0.375rem;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.625rem;
+  --radius-3xl: 0.75rem;
+
+  --shadow-card: 0 1px 2px rgb(16 43 70 / 0.05), 0 4px 16px -10px rgb(16 43 70 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(16 43 70 / 0.06), 0 18px 36px -18px rgb(16 43 70 / 0.28);
+
+  --breakpoint-nav: 68rem;
+}
