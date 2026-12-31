@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { products, findProduct, relatedProducts } from './data/products'
-import { filterWithoutLetter, letterCounts, letterOf, paginate, sortProducts, type ProductQuery } from './utils/productFilters'
+import { products, findProduct } from './data/products'
+import { filterWithoutLetter, letterCounts, letterOf, paginate, sortProducts, relatedProducts, type ProductQuery } from './utils/productFilters'
 import { isEmail, isPhone, isQuantity, resumeError } from './utils/validators'
 
 const query: ProductQuery = { search: '', letter: '', categories: [], types: [], weights: [], name: '', availability: '', sort: 'name-asc', page: 1, perPage: 12 }
@@ -67,7 +67,7 @@ describe('filtering', () => {
   })
   it('suggests related products from the same category', () => {
     const p = findProduct('xphos-pd-g3')!
-    expect(relatedProducts(p).every((r) => r.category === p.category && r.id !== p.id)).toBe(true)
+    expect(relatedProducts(products, p).every((r) => r.category === p.category && r.id !== p.id)).toBe(true)
   })
 })
 

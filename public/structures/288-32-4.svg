@@ -1,0 +1,23 @@
+<svg id="mol45" xmlns="http://www.w3.org/2000/svg" version="1.1" width="68px" height="82px" viewBox="287 169 68 82">
+  <style> #mol45 text {font-family: sans-serif;} #mol45 { pointer-events:none; } #mol45 .event  { pointer-events:all; } #mol45 line { stroke-linecap:round; } #mol45 polygon { stroke-linejoin:round; } </style>
+  <text x="319.31" y="234.08" stroke="none" font-size="14" fill="rgb(48,80,248)">N</text>
+  <text x="329.41" y="234.08" stroke="none" font-size="14" fill="rgb(48,80,248)">H</text>
+  <text x="319.31" y="195.25" stroke="none" font-size="14" fill="rgb(48,80,248)">N</text>
+  <line x1="301.53" y1="198" x2="301.53" y2="222" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="305.13" y1="201.02" x2="305.13" y2="218.98" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="338.47" y1="210" x2="329.45" y2="197.58" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="333.78" y1="209.68" x2="326.53" y2="199.7" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="301.53" y1="222" x2="318.31" y2="227.45" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="329.45" y1="222.42" x2="338.47" y2="210" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="301.53" y1="198" x2="318.31" y2="192.55" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol45:Bond:0" class="event" x1="301.53" y1="198" x2="301.53" y2="222" stroke-width="8" opacity="0" />
+  <line id="mol45:Bond:3" class="event" x1="338.47" y1="210" x2="324.36" y2="190.58" stroke-width="8" opacity="0" />
+  <line id="mol45:Bond:1" class="event" x1="301.53" y1="222" x2="324.36" y2="229.42" stroke-width="8" opacity="0" />
+  <line id="mol45:Bond:2" class="event" x1="324.36" y1="229.42" x2="338.47" y2="210" stroke-width="8" opacity="0" />
+  <line id="mol45:Bond:4" class="event" x1="301.53" y1="198" x2="324.36" y2="190.58" stroke-width="8" opacity="0" />
+  <circle id="mol45:Atom:0" class="event" cx="301.53" cy="198" r="8" opacity="0" />
+  <circle id="mol45:Atom:1" class="event" cx="301.53" cy="222" r="8" opacity="0" />
+  <circle id="mol45:Atom:2" class="event" cx="324.36" cy="229.42" r="8" opacity="0" />
+  <circle id="mol45:Atom:3" class="event" cx="338.47" cy="210" r="8" opacity="0" />
+  <circle id="mol45:Atom:4" class="event" cx="324.36" cy="190.58" r="8" opacity="0" />
+</svg>

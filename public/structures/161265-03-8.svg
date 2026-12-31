@@ -1,0 +1,70 @@
+<svg id="mol48" xmlns="http://www.w3.org/2000/svg" version="1.1" width="154px" height="156px" viewBox="234 136 154 156">
+  <style> #mol48 text {font-family: sans-serif;} #mol48 { pointer-events:none; } #mol48 .event  { pointer-events:all; } #mol48 line { stroke-linecap:round; } #mol48 polygon { stroke-linejoin:round; } </style>
+  <text x="249.31" y="202.67" stroke="none" font-size="14" fill="rgb(148,0,148)">PPh2</text>
+  <text x="302.55" y="226.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="290.88" y="274.67" stroke="none" font-size="14" fill="rgb(148,0,148)">PPh2</text>
+  <line x1="328.78" y1="186" x2="328.78" y2="162" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="325.18" y1="183.44" x2="325.18" y2="164.56" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="308" y1="150" x2="287.22" y2="162" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="307.58" y1="154.4" x2="291.23" y2="163.84" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="287.22" y1="186" x2="308" y2="198" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="291.23" y1="184.16" x2="307.58" y2="193.6" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="328.78" y1="234" x2="328.78" y2="258" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="332.38" y1="236.56" x2="332.38" y2="255.44" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="349.57" y1="270" x2="370.35" y2="258" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="349.99" y1="265.6" x2="366.34" y2="256.16" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="370.35" y1="234" x2="349.57" y2="222" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="366.34" y1="235.84" x2="349.99" y2="226.4" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="373.57" y1="198" x2="349.57" y2="198" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="349.57" y1="198" x2="361.57" y2="177.22" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="349.57" y1="198" x2="328.78" y2="186" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="328.78" y1="162" x2="308" y2="150" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="287.22" y1="162" x2="287.22" y2="186" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="287.22" y1="186" x2="278.56" y2="191" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="328.78" y1="186" x2="308" y2="198" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="308" y1="198" x2="308" y2="215" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="314.45" y1="225.72" x2="328.78" y2="234" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="328.78" y1="258" x2="320.12" y2="263" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="328.78" y1="258" x2="349.57" y2="270" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="370.35" y1="258" x2="370.35" y2="234" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="328.78" y1="234" x2="349.57" y2="222" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="349.57" y1="198" x2="349.57" y2="222" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol48:Bond:3" class="event" x1="328.78" y1="186" x2="328.78" y2="162" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:5" class="event" x1="308" y1="150" x2="287.22" y2="162" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:8" class="event" x1="287.22" y1="186" x2="308" y2="198" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:12" class="event" x1="328.78" y1="234" x2="328.78" y2="258" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:15" class="event" x1="349.57" y1="270" x2="370.35" y2="258" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:17" class="event" x1="370.35" y1="234" x2="349.57" y2="222" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:0" class="event" x1="373.57" y1="198" x2="349.57" y2="198" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:1" class="event" x1="349.57" y1="198" x2="361.57" y2="177.22" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:2" class="event" x1="349.57" y1="198" x2="328.78" y2="186" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:4" class="event" x1="328.78" y1="162" x2="308" y2="150" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:6" class="event" x1="287.22" y1="162" x2="287.22" y2="186" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:7" class="event" x1="287.22" y1="186" x2="266.43" y2="198" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:9" class="event" x1="328.78" y1="186" x2="308" y2="198" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:10" class="event" x1="308" y1="198" x2="308" y2="222" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:11" class="event" x1="308" y1="222" x2="328.78" y2="234" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:13" class="event" x1="328.78" y1="258" x2="308" y2="270" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:14" class="event" x1="328.78" y1="258" x2="349.57" y2="270" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:16" class="event" x1="370.35" y1="258" x2="370.35" y2="234" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:18" class="event" x1="328.78" y1="234" x2="349.57" y2="222" stroke-width="8" opacity="0" />
+  <line id="mol48:Bond:19" class="event" x1="349.57" y1="198" x2="349.57" y2="222" stroke-width="8" opacity="0" />
+  <circle id="mol48:Atom:0" class="event" cx="373.57" cy="198" r="8" opacity="0" />
+  <circle id="mol48:Atom:1" class="event" cx="349.57" cy="198" r="8" opacity="0" />
+  <circle id="mol48:Atom:2" class="event" cx="361.57" cy="177.22" r="8" opacity="0" />
+  <circle id="mol48:Atom:3" class="event" cx="328.78" cy="186" r="8" opacity="0" />
+  <circle id="mol48:Atom:4" class="event" cx="328.78" cy="162" r="8" opacity="0" />
+  <circle id="mol48:Atom:5" class="event" cx="308" cy="150" r="8" opacity="0" />
+  <circle id="mol48:Atom:6" class="event" cx="287.22" cy="162" r="8" opacity="0" />
+  <circle id="mol48:Atom:7" class="event" cx="287.22" cy="186" r="8" opacity="0" />
+  <circle id="mol48:Atom:8" class="event" cx="266.43" cy="198" r="8" opacity="0" />
+  <circle id="mol48:Atom:9" class="event" cx="308" cy="198" r="8" opacity="0" />
+  <circle id="mol48:Atom:10" class="event" cx="308" cy="222" r="8" opacity="0" />
+  <circle id="mol48:Atom:11" class="event" cx="328.78" cy="234" r="8" opacity="0" />
+  <circle id="mol48:Atom:12" class="event" cx="328.78" cy="258" r="8" opacity="0" />
+  <circle id="mol48:Atom:13" class="event" cx="308" cy="270" r="8" opacity="0" />
+  <circle id="mol48:Atom:14" class="event" cx="349.57" cy="270" r="8" opacity="0" />
+  <circle id="mol48:Atom:15" class="event" cx="370.35" cy="258" r="8" opacity="0" />
+  <circle id="mol48:Atom:16" class="event" cx="370.35" cy="234" r="8" opacity="0" />
+  <circle id="mol48:Atom:17" class="event" cx="349.57" cy="222" r="8" opacity="0" />
+</svg>

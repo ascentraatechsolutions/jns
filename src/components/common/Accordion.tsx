@@ -4,11 +4,11 @@ import { Plus } from 'lucide-react'
 export default function Accordion({ items }: { items: { q: string; a: string }[] }) {
   const [open, setOpen] = useState(0)
   return (
-    <div className="card divide-y divide-line overflow-hidden">
+    <div className="card divide-y divide-line overflow-hidden !shadow-lift">
       {items.map((item, i) => {
         const isOpen = open === i
         return (
-          <div key={item.q} className={`border-l-4 transition-colors ${isOpen ? 'border-l-brand bg-[#f9fcfe]' : 'border-l-transparent'}`}>
+          <div key={i} className={`border-l-4 transition-colors ${isOpen ? 'border-l-brand bg-[#f9fcfe]' : 'border-l-transparent'}`}>
             <h3 className="!text-base">
               <button type="button" id={`faq-${i}`} aria-expanded={isOpen} aria-controls={`faq-panel-${i}`} onClick={() => setOpen(isOpen ? -1 : i)} className="flex w-full items-center gap-4 px-5 py-5 text-left font-bold hover:text-brand">
                 <span aria-hidden className="text-sm font-extrabold text-brand/60">{String(i + 1).padStart(2, '0')}</span>

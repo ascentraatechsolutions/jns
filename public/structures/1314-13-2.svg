@@ -1,0 +1,10 @@
+<svg id="mol32" xmlns="http://www.w3.org/2000/svg" version="1.1" width="65px" height="55px" viewBox="286 183 65 55">
+  <style> #mol32 text {font-family: sans-serif;} #mol32 { pointer-events:none; } #mol32 .event  { pointer-events:all; } #mol32 line { stroke-linecap:round; } #mol32 polygon { stroke-linejoin:round; } </style>
+  <text x="324.95" y="208.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="301.44" y="220.67" stroke="none" font-size="14" fill="rgb(125,128,176)">Zn</text>
+  <line x1="323.05" y1="206.16" x2="317.88" y2="209.15" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="324.85" y1="209.28" x2="319.68" y2="212.27" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol32:Bond:0" class="event" x1="330.39" y1="204" x2="309.61" y2="216" stroke-width="8" opacity="0" />
+  <circle id="mol32:Atom:0" class="event" cx="330.39" cy="204" r="8" opacity="0" />
+  <circle id="mol32:Atom:1" class="event" cx="309.61" cy="216" r="8" opacity="0" />
+</svg>

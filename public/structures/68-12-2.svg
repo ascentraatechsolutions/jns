@@ -1,0 +1,19 @@
+<svg id="mol16" xmlns="http://www.w3.org/2000/svg" version="1.1" width="98px" height="65px" viewBox="268 178 98 65">
+  <style> #mol16 text {font-family: sans-serif;} #mol16 { pointer-events:none; } #mol16 .event  { pointer-events:all; } #mol16 line { stroke-linecap:round; } #mol16 polygon { stroke-linejoin:round; } </style>
+  <text x="325.34" y="208.67" stroke="none" font-size="14" fill="rgb(48,80,248)">N</text>
+  <text x="283.38" y="208.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <line x1="308.71" y1="190.44" x2="294.37" y2="198.72" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="308.29" y1="194.84" x2="296.17" y2="201.84" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="351.18" y1="192" x2="336.45" y2="200.5" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="330.39" y1="211" x2="330.39" y2="228" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="324.34" y1="200.21" x2="308.71" y2="190.44" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol16:Bond:3" class="event" x1="309.61" y1="192" x2="288.82" y2="204" stroke-width="8" opacity="0" />
+  <line id="mol16:Bond:0" class="event" x1="351.18" y1="192" x2="330.39" y2="204" stroke-width="8" opacity="0" />
+  <line id="mol16:Bond:1" class="event" x1="330.39" y1="204" x2="330.39" y2="228" stroke-width="8" opacity="0" />
+  <line id="mol16:Bond:2" class="event" x1="330.39" y1="204" x2="309.61" y2="192" stroke-width="8" opacity="0" />
+  <circle id="mol16:Atom:0" class="event" cx="351.18" cy="192" r="8" opacity="0" />
+  <circle id="mol16:Atom:1" class="event" cx="330.39" cy="204" r="8" opacity="0" />
+  <circle id="mol16:Atom:2" class="event" cx="330.39" cy="228" r="8" opacity="0" />
+  <circle id="mol16:Atom:3" class="event" cx="309.61" cy="192" r="8" opacity="0" />
+  <circle id="mol16:Atom:4" class="event" cx="288.82" cy="204" r="8" opacity="0" />
+</svg>

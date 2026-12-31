@@ -1,4 +1,6 @@
 /**
+ * STARTER DATA, copied into the database once by `npm run db:setup`. The website
+ * reads the database, so editing this file does not change a set-up site.
  * DEMONSTRATION DATA ONLY. This is not the JNS Organics catalogue.
  *
  * Entries are common chemicals with public identifiers, used to show how the
@@ -96,9 +98,3 @@ export const products: Product[] = (Object.entries(rows) as [CategoryId, Row[]][
 )
 
 export const findProduct = (slug: string) => products.find((p) => p.slug === slug)
-
-export const relatedProducts = (product: Product, limit = 4) =>
-  products
-    .filter((p) => p.id !== product.id && p.category === product.category)
-    .sort((a, b) => Number(b.productType === product.productType) - Number(a.productType === product.productType))
-    .slice(0, limit)

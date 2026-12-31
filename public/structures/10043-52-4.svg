@@ -1,0 +1,12 @@
+<svg id="mol24" xmlns="http://www.w3.org/2000/svg" version="1.1" width="128px" height="44px" viewBox="258 188 128 44">
+  <style> #mol24 text {font-family: sans-serif;} #mol24 { pointer-events:none; } #mol24 .event  { pointer-events:all; } #mol24 line { stroke-linecap:round; } #mol24 polygon { stroke-linejoin:round; } </style>
+  <text x="273.39" y="214.67" stroke="none" font-size="14" fill="rgb(31,240,31)">Cl</text>
+  <text x="287.61" y="209" stroke="none" font-size="9" fill="rgb(31,240,31)">-</text>
+  <text x="311.05" y="214.67" stroke="none" font-size="14" fill="rgb(61,255,0)">Ca</text>
+  <text x="329.95" y="209" stroke="none" font-size="9" fill="rgb(61,255,0)">2+</text>
+  <text x="353.39" y="214.67" stroke="none" font-size="14" fill="rgb(31,240,31)">Cl</text>
+  <text x="367.61" y="209" stroke="none" font-size="9" fill="rgb(31,240,31)">-</text>
+  <circle id="mol24:Atom:0" class="event" cx="280" cy="210" r="8" opacity="0" />
+  <circle id="mol24:Atom:1" class="event" cx="320" cy="210" r="8" opacity="0" />
+  <circle id="mol24:Atom:2" class="event" cx="360" cy="210" r="8" opacity="0" />
+</svg>

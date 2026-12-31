@@ -1,13 +1,9 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import { ChevronDown, RotateCcw } from 'lucide-react'
 import { categories } from '../../data/categories'
-import { products } from '../../data/products'
+import { useCatalogue } from '../../data/catalogue'
 import type { Product } from '../../data/types'
 import { ALPHABET, WEIGHT_BANDS, weightBand, type ProductQuery } from '../../utils/productFilters'
-
-const types = [...new Set(products.map((p) => p.productType).filter(Boolean) as string[])].sort()
-const availability = [...new Set(products.map((p) => p.availabilityStatus).filter(Boolean) as string[])]
-const count = (match: (p: Product) => boolean) => products.filter(match).length
 
 export interface Draft {
   categories: string[]
@@ -52,6 +48,10 @@ function Checks({ title, options, value, onChange }: { title: string; options: {
 
 export default function FilterPanel({ query, onApply, onReset }: { query: ProductQuery; onApply: (draft: Draft) => void; onReset: () => void }) {
   const [draft, setDraft] = useState(() => pick(query))
+  const { products } = useCatalogue()
+  const types = [...new Set(products.map((p) => p.productType).filter(Boolean) as string[])].sort()
+  const availability = [...new Set(products.map((p) => p.availabilityStatus).filter(Boolean) as string[])]
+  const count = (match: (p: Product) => boolean) => products.filter(match).length
   // Keep in step when the URL changes elsewhere (A–Z bar, header menu, chips).
   useEffect(() => setDraft(pick(query)), [query])
   const set = <K extends keyof Draft>(key: K, value: Draft[K]) => setDraft((d) => ({ ...d, [key]: value }))

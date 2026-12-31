@@ -1,10 +1,13 @@
-import { Info } from 'lucide-react'
-import { UNITS } from '../../hooks/useRFQ'
+import { Phone } from 'lucide-react'
+import { useSite } from '../../content/store'
+import { api } from '../../data/api'
 import type { Product } from '../../data/types'
 import { isEmail, isQuantity, type Errors } from '../../utils/validators'
 import { Input, Textarea } from '../forms/Field'
 import { SubmitButton, SubmitError, Success } from '../forms/FormParts'
 import { useForm } from '../forms/useForm'
+
+const UNITS = ['kg', 'g', 'L', 'mL', 'Units', 'Other']
 
 const initial = { name: '', email: '', qty: '', unit: '', comment: '' }
 
@@ -17,21 +20,27 @@ const validate = (v: typeof initial) => {
   return e
 }
 
-/** Single-product enquiry beside the product details. Simulated, like every form here. */
+/** Single-product enquiry below the product details. */
 export default function QuickQuote({ product }: { product: Product }) {
-  const form = useForm(initial, validate)
+  const form = useForm(initial, validate, (values) => api('/forms/quote', 'POST', { ...values, product: product.name }))
   const unit = form.bind('unit')
+  const site = useSite()
   return (
-    <section aria-labelledby="quick-quote" className="card overflow-hidden">
-      <div className="border-b border-line bg-[#eef6fc] px-5 py-4">
-        <h2 id="quick-quote" className="!text-base !font-semibold">Looking for a custom quote for <strong className="font-extrabold [overflow-wrap:anywhere]">{product.name}</strong>?</h2>
+    <section aria-labelledby="quick-quote" className="card grid overflow-hidden lg:grid-cols-[20rem_minmax(0,1fr)]">
+      <div className="bg-gradient-to-br from-navy to-navy-deep p-6 text-white sm:p-8">
+        <h2 id="quick-quote" className="!text-xl !leading-snug !font-semibold !text-white">Looking for a custom quote for <strong className="font-extrabold text-[#b7e07a] [overflow-wrap:anywhere]">{product.name}</strong>?</h2>
+        <p className="mt-3 text-sm text-white/75">Tell us the quantity you need and we will get back to you.</p>
+        <a href={site.phoneHref} className="mt-6 inline-flex items-center gap-3 text-sm font-bold hover:text-[#b7e07a]">
+          <span className="flex size-10 items-center justify-center rounded-full bg-white/10"><Phone className="size-4" aria-hidden /></span>
+          {site.phone}
+        </a>
       </div>
-      <div className="p-5">
+      <div className="p-6 sm:p-8">
         {form.status === 'success' ? (
-          <Success title="Quote request received (demo)" onReset={form.reset} />
+          <Success title="Quote request sent" onReset={form.reset} />
         ) : (
           <form noValidate onSubmit={form.submit}>
-            <fieldset disabled={form.status === 'sending'} className="grid grid-cols-2 gap-3">
+            <fieldset disabled={form.status === 'sending'} className="grid grid-cols-2 items-start gap-4 md:grid-cols-4">
               <Input label="Name" required autoComplete="name" className="col-span-2" {...form.bind('name')} />
               <Input label="Email" type="email" required autoComplete="email" className="col-span-2" {...form.bind('email')} />
               <Input label="Qty" inputMode="decimal" required {...form.bind('qty')} />
@@ -43,11 +52,10 @@ export default function QuickQuote({ product }: { product: Product }) {
                 </select>
                 {unit.error && <p id="quote-unit-note" className="mt-1 text-sm font-semibold text-red-700">{unit.error}</p>}
               </div>
-              <Textarea label="Additional Comment" rows={3} className="col-span-2" {...form.bind('comment')} />
-              <div className="col-span-2 space-y-2">
-                {form.status === 'error' && <SubmitError />}
+              <Textarea label="Additional Comment" rows={3} className="col-span-2 md:col-span-4" {...form.bind('comment')} />
+              <div className="col-span-2 space-y-2 md:col-span-4 md:justify-self-end">
+                {form.status === 'error' && <SubmitError message={form.failure} />}
                 <SubmitButton status={form.status} label="Submit" />
-                <p className="flex gap-2 text-xs text-muted"><Info className="mt-0.5 size-3.5 shrink-0" aria-hidden />Demonstration form: nothing is sent or stored.</p>
               </div>
             </fieldset>
           </form>

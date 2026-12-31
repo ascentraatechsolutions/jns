@@ -1,0 +1,29 @@
+<svg id="mol19" xmlns="http://www.w3.org/2000/svg" version="1.1" width="108px" height="84px" viewBox="274 165 108 84">
+  <style> #mol19 text {font-family: sans-serif;} #mol19 { pointer-events:none; } #mol19 .event  { pointer-events:all; } #mol19 line { stroke-linecap:round; } #mol19 polygon { stroke-linejoin:round; } </style>
+  <text x="345.73" y="190.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="356.62" y="190.67" stroke="none" font-size="14" fill="rgb(255,13,13)">H</text>
+  <line x1="330.39" y1="198" x2="309.61" y2="186" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="326.37" y1="199.84" x2="310.03" y2="190.4" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="288.82" y1="198" x2="288.82" y2="222" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="292.42" y1="200.56" x2="292.42" y2="219.44" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="309.61" y1="234" x2="330.39" y2="222" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="310.03" y1="229.6" x2="326.37" y2="220.16" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="344.73" y1="189.72" x2="330.39" y2="198" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="309.61" y1="186" x2="288.82" y2="198" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="288.82" y1="222" x2="309.61" y2="234" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="330.39" y1="198" x2="330.39" y2="222" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol19:Bond:1" class="event" x1="330.39" y1="198" x2="309.61" y2="186" stroke-width="8" opacity="0" />
+  <line id="mol19:Bond:3" class="event" x1="288.82" y1="198" x2="288.82" y2="222" stroke-width="8" opacity="0" />
+  <line id="mol19:Bond:5" class="event" x1="309.61" y1="234" x2="330.39" y2="222" stroke-width="8" opacity="0" />
+  <line id="mol19:Bond:0" class="event" x1="351.18" y1="186" x2="330.39" y2="198" stroke-width="8" opacity="0" />
+  <line id="mol19:Bond:2" class="event" x1="309.61" y1="186" x2="288.82" y2="198" stroke-width="8" opacity="0" />
+  <line id="mol19:Bond:4" class="event" x1="288.82" y1="222" x2="309.61" y2="234" stroke-width="8" opacity="0" />
+  <line id="mol19:Bond:6" class="event" x1="330.39" y1="198" x2="330.39" y2="222" stroke-width="8" opacity="0" />
+  <circle id="mol19:Atom:0" class="event" cx="351.18" cy="186" r="8" opacity="0" />
+  <circle id="mol19:Atom:1" class="event" cx="330.39" cy="198" r="8" opacity="0" />
+  <circle id="mol19:Atom:2" class="event" cx="309.61" cy="186" r="8" opacity="0" />
+  <circle id="mol19:Atom:3" class="event" cx="288.82" cy="198" r="8" opacity="0" />
+  <circle id="mol19:Atom:4" class="event" cx="288.82" cy="222" r="8" opacity="0" />
+  <circle id="mol19:Atom:5" class="event" cx="309.61" cy="234" r="8" opacity="0" />
+  <circle id="mol19:Atom:6" class="event" cx="330.39" cy="222" r="8" opacity="0" />
+</svg>

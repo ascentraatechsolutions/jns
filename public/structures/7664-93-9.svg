@@ -1,0 +1,25 @@
+<svg id="mol7" xmlns="http://www.w3.org/2000/svg" version="1.1" width="103px" height="91px" viewBox="268 165 103 91">
+  <style> #mol7 text {font-family: sans-serif;} #mol7 { pointer-events:none; } #mol7 .event  { pointer-events:all; } #mol7 line { stroke-linecap:round; } #mol7 polygon { stroke-linejoin:round; } </style>
+  <text x="335.34" y="226.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="346.23" y="226.67" stroke="none" font-size="14" fill="rgb(255,13,13)">H</text>
+  <text x="315.33" y="214.67" stroke="none" font-size="14" fill="rgb(205,205,38)">S</text>
+  <text x="314.55" y="190.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="314.55" y="238.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="293.77" y="226.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="283.66" y="226.67" stroke="none" font-size="14" fill="rgb(255,13,13)">H</text>
+  <line x1="321.8" y1="203" x2="321.8" y2="193" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="318.2" y1="203" x2="318.2" y2="193" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="318.2" y1="217" x2="318.2" y2="227" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="321.8" y1="217" x2="321.8" y2="227" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="334.34" y1="218.28" x2="325.67" y2="213.27" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="314.33" y1="213.27" x2="305.66" y2="218.28" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol7:Bond:1" class="event" x1="320" y1="210" x2="320" y2="186" stroke-width="8" opacity="0" />
+  <line id="mol7:Bond:2" class="event" x1="320" y1="210" x2="320" y2="234" stroke-width="8" opacity="0" />
+  <line id="mol7:Bond:0" class="event" x1="340.78" y1="222" x2="320" y2="210" stroke-width="8" opacity="0" />
+  <line id="mol7:Bond:3" class="event" x1="320" y1="210" x2="299.22" y2="222" stroke-width="8" opacity="0" />
+  <circle id="mol7:Atom:0" class="event" cx="340.78" cy="222" r="8" opacity="0" />
+  <circle id="mol7:Atom:1" class="event" cx="320" cy="210" r="8" opacity="0" />
+  <circle id="mol7:Atom:2" class="event" cx="320" cy="186" r="8" opacity="0" />
+  <circle id="mol7:Atom:3" class="event" cx="320" cy="234" r="8" opacity="0" />
+  <circle id="mol7:Atom:4" class="event" cx="299.22" cy="222" r="8" opacity="0" />
+</svg>

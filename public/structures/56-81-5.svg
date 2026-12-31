@@ -1,0 +1,25 @@
+<svg id="mol18" xmlns="http://www.w3.org/2000/svg" version="1.1" width="145px" height="72px" viewBox="247 178 145 72">
+  <style> #mol18 text {font-family: sans-serif;} #mol18 { pointer-events:none; } #mol18 .event  { pointer-events:all; } #mol18 line { stroke-linecap:round; } #mol18 polygon { stroke-linejoin:round; } </style>
+  <text x="356.12" y="208.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="367.02" y="208.67" stroke="none" font-size="14" fill="rgb(255,13,13)">H</text>
+  <text x="314.55" y="232.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="325.45" y="232.67" stroke="none" font-size="14" fill="rgb(255,13,13)">H</text>
+  <text x="272.98" y="208.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="262.88" y="208.67" stroke="none" font-size="14" fill="rgb(255,13,13)">H</text>
+  <line x1="355.12" y1="200.28" x2="340.78" y2="192" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="340.78" y1="192" x2="320" y2="204" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="320" y1="204" x2="320" y2="221" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="320" y1="204" x2="299.22" y2="192" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="299.22" y1="192" x2="284.88" y2="200.28" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol18:Bond:0" class="event" x1="361.57" y1="204" x2="340.78" y2="192" stroke-width="8" opacity="0" />
+  <line id="mol18:Bond:1" class="event" x1="340.78" y1="192" x2="320" y2="204" stroke-width="8" opacity="0" />
+  <line id="mol18:Bond:2" class="event" x1="320" y1="204" x2="320" y2="228" stroke-width="8" opacity="0" />
+  <line id="mol18:Bond:3" class="event" x1="320" y1="204" x2="299.22" y2="192" stroke-width="8" opacity="0" />
+  <line id="mol18:Bond:4" class="event" x1="299.22" y1="192" x2="278.43" y2="204" stroke-width="8" opacity="0" />
+  <circle id="mol18:Atom:0" class="event" cx="361.57" cy="204" r="8" opacity="0" />
+  <circle id="mol18:Atom:1" class="event" cx="340.78" cy="192" r="8" opacity="0" />
+  <circle id="mol18:Atom:2" class="event" cx="320" cy="204" r="8" opacity="0" />
+  <circle id="mol18:Atom:3" class="event" cx="320" cy="228" r="8" opacity="0" />
+  <circle id="mol18:Atom:4" class="event" cx="299.22" cy="192" r="8" opacity="0" />
+  <circle id="mol18:Atom:5" class="event" cx="278.43" cy="204" r="8" opacity="0" />
+</svg>

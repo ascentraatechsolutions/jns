@@ -1,0 +1,17 @@
+<svg id="mol1" xmlns="http://www.w3.org/2000/svg" version="1.1" width="87px" height="79px" viewBox="268 171 87 79">
+  <style> #mol1 text {font-family: sans-serif;} #mol1 { pointer-events:none; } #mol1 .event  { pointer-events:all; } #mol1 line { stroke-linecap:round; } #mol1 polygon { stroke-linejoin:round; } </style>
+  <text x="314.55" y="196.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="293.77" y="232.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="283.66" y="232.67" stroke="none" font-size="14" fill="rgb(255,13,13)">H</text>
+  <line x1="321.8" y1="217.04" x2="321.8" y2="199" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="318.2" y1="217.04" x2="318.2" y2="199" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="340.78" y1="228" x2="320" y2="216" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="320" y1="216" x2="305.66" y2="224.28" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol1:Bond:1" class="event" x1="320" y1="216" x2="320" y2="192" stroke-width="8" opacity="0" />
+  <line id="mol1:Bond:0" class="event" x1="340.78" y1="228" x2="320" y2="216" stroke-width="8" opacity="0" />
+  <line id="mol1:Bond:2" class="event" x1="320" y1="216" x2="299.22" y2="228" stroke-width="8" opacity="0" />
+  <circle id="mol1:Atom:0" class="event" cx="340.78" cy="228" r="8" opacity="0" />
+  <circle id="mol1:Atom:1" class="event" cx="320" cy="216" r="8" opacity="0" />
+  <circle id="mol1:Atom:2" class="event" cx="320" cy="192" r="8" opacity="0" />
+  <circle id="mol1:Atom:3" class="event" cx="299.22" cy="228" r="8" opacity="0" />
+</svg>

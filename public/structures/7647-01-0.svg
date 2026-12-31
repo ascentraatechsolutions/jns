@@ -1,0 +1,6 @@
+<svg id="mol3" xmlns="http://www.w3.org/2000/svg" version="1.1" width="54px" height="43px" viewBox="288 189 54 43">
+  <style> #mol3 text {font-family: sans-serif;} #mol3 { pointer-events:none; } #mol3 .event  { pointer-events:all; } #mol3 line { stroke-linecap:round; } #mol3 polygon { stroke-linejoin:round; } </style>
+  <text x="313.39" y="214.67" stroke="none" font-size="14" fill="rgb(31,240,31)">Cl</text>
+  <text x="303.28" y="214.67" stroke="none" font-size="14" fill="rgb(31,240,31)">H</text>
+  <circle id="mol3:Atom:0" class="event" cx="320" cy="210" r="8" opacity="0" />
+</svg>

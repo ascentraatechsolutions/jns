@@ -81,3 +81,10 @@ export function paginate<T>(list: T[], page: number, perPage: number) {
   const current = Math.min(Math.max(1, page), pages)
   return { pages, current, items: list.slice((current - 1) * perPage, current * perPage), from: list.length ? (current - 1) * perPage + 1 : 0, to: Math.min(current * perPage, list.length) }
 }
+
+/** Same category, with the same product type first. */
+export const relatedProducts = (list: Product[], product: Product, limit = 4) =>
+  list
+    .filter((p) => p.id !== product.id && p.category === product.category)
+    .sort((a, b) => Number(b.productType === product.productType) - Number(a.productType === product.productType))
+    .slice(0, limit)

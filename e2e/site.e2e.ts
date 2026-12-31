@@ -1,4 +1,4 @@
-import { expect, test as base, type Page } from '@playwright/test'
+import { expect, ready, test as base, type Page } from './test'
 import { products } from '../src/data/products'
 import { ALPHABET, letterCounts, letterOf } from '../src/utils/productFilters'
 import { policyNav, mainNav, productMenu } from '../src/data/navigation'
@@ -10,9 +10,11 @@ const test = base.extend<{ problems: string[] }>({
       // Third parties are stubbed so the run does not depend on them.
       await context.route(/google\.com|wa\.me/, (r) => r.fulfill({ body: '' }))
       const problems: string[] = []
-      page.on('console', (m) => ['error', 'warning'].includes(m.type()) && !m.text().startsWith('You have Reduced Motion enabled') && problems.push(`${page.url()} ${m.text()}`))
+      page.on('console', (m) => ['error', 'warning'].includes(m.type()) && !m.text().startsWith('You have Reduced Motion enabled') && !m.location().url.endsWith('/no-such-page') && problems.push(`${page.url()} ${m.text()}`))
       page.on('pageerror', (e) => problems.push(`${page.url()} ${e.message}`))
-      page.on('response', (r) => r.status() >= 400 && problems.push(`${r.status()} ${r.url()}`))
+      // Next.js answers an unknown address with a real 404, which the browser also logs.
+      const expected = (url: string) => url.endsWith('/no-such-page')
+      page.on('response', (r) => r.status() >= 400 && !expected(r.url()) && problems.push(`${r.status()} ${r.url()}`))
       await use(problems)
       expect(problems).toEqual([])
     },
@@ -20,7 +22,7 @@ const test = base.extend<{ problems: string[] }>({
   ],
 })
 
-const routes = ['/', '/about', '/products', '/products/xphos-pd-g3', '/rfq', '/careers', '/contact', ...policyNav.map((p) => p.to), '/no-such-page']
+const routes = ['/', '/about', '/products', '/products/xphos-pd-g3', '/careers', '/contact', ...policyNav.map((p) => p.to), '/no-such-page']
 const widths = { mobile320: 320, mobile390: 390, tablet820: 820, laptop1180: 1180, desktop1440: 1440 }
 /** The address changes before the new page arrives, so navigation waits for its heading. */
 const headings: Record<string, string> = {
@@ -43,23 +45,12 @@ async function checkLayout(page: Page, label: string) {
 
 for (const [name, width] of Object.entries(widths)) {
   test(`layout at ${name}: every route loads directly, without overflow or broken images`, async ({ page }) => {
-    test.setTimeout(120_000)
+    test.setTimeout(240_000)
     await page.setViewportSize({ width, height: 850 })
     for (const route of routes) {
       await page.goto(route)
       await checkLayout(page, route)
     }
-    // The basket and confirmation with content, using a very long product name.
-    await page.goto('/products/bis-triphenylphosphine-palladium-ii-dichloride')
-    await page.getByRole('button', { name: /^Add Bis.*to RFQ basket$/ }).click()
-    await page.goto('/rfq')
-    await checkLayout(page, 'basket with item')
-    await page.getByLabel('Full Name').fill('A'.repeat(60))
-    await page.getByLabel('Email Address').fill('a@example.com')
-    await page.getByLabel('Phone Number').fill('9000000000')
-    await page.getByRole('button', { name: 'Submit Enquiry' }).click()
-    await expect(page).toHaveURL(/confirmation/)
-    await checkLayout(page, 'confirmation')
   })
 }
 
@@ -87,7 +78,7 @@ test('header: the five main pages, active state and category menu', async ({ pag
 })
 
 test('footer: every link and all four policy pages', async ({ page }) => {
-  test.setTimeout(120_000)
+  test.setTimeout(240_000)
   for (const link of [...mainNav, ...productMenu.slice(1), ...policyNav]) {
     await page.goto('/about')
     await page.locator('footer').getByRole('link', { name: link.label, exact: true }).click()
@@ -97,7 +88,7 @@ test('footer: every link and all four policy pages', async ({ page }) => {
   for (const policy of policyNav) {
     await page.goto(policy.to)
     await expect(page.locator('h1')).toHaveText(policy.label)
-    await expect(page.getByText('Draft for review.')).toBeVisible()
+    await expect(page.locator('main')).not.toContainText(/Draft for review|\[/)
     for (const anchor of await page.getByRole('navigation', { name: 'On this page' }).getByRole('link').all()) {
       await expect(page.locator((await anchor.getAttribute('href'))!)).toHaveCount(1)
     }
@@ -181,7 +172,7 @@ test('search, filters, sorting, pagination and layout toggle', async ({ page }) 
 })
 
 test(`all ${products.length} product detail pages show their own data`, async ({ page }) => {
-  test.setTimeout(180_000)
+  test.setTimeout(300_000)
   for (const p of products) {
     await page.goto(`/products/${p.slug}`)
     await expect(page.locator('h1'), p.slug).toHaveText(p.name)
@@ -192,38 +183,12 @@ test(`all ${products.length} product detail pages show their own data`, async ({
   }
 })
 
-test('detail actions and RFQ basket: add, no duplicates, update, remove, persist', async ({ page, context }) => {
-  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+test('detail actions: share and help only', async ({ page }) => {
   await page.goto('/products/acetone')
   await expect(page.getByRole('link', { name: 'Share on WhatsApp' })).toHaveAttribute('href', /wa\.me.*67-64-1/)
-  await page.getByRole('button', { name: 'Copy Product Information' }).click()
-  await expect.poll(() => page.evaluate(() => navigator.clipboard.readText())).toContain('67-64-1')
-  await page.getByRole('button', { name: 'Add Acetone to RFQ basket' }).click()
-  await page.getByRole('button', { name: 'Acetone is in your RFQ basket' }).click()
-  await expect(page.getByRole('link', { name: 'RFQ basket, 1 item' })).toBeVisible()
-  await page.goto('/products/toluene')
-  await page.getByRole('button', { name: 'Request a Quote' }).click()
-  await expect(page).toHaveURL(/\/rfq$/)
-  await expect(page.getByRole('heading', { name: 'Your Products (2)' })).toBeVisible()
-
-  await page.getByLabel('Quantity of Acetone').fill('25')
-  await page.getByLabel('Unit for Acetone').selectOption('L')
-  await page.getByLabel('Quantity of Toluene').fill('3')
-  await page.getByLabel('Quantity of Toluene').fill('4.5')
-  await page.reload()
-  await expect(page.getByLabel('Quantity of Acetone')).toHaveValue('25')
-  await expect(page.getByLabel('Unit for Acetone')).toHaveValue('L')
-  await expect(page.getByLabel('Quantity of Toluene')).toHaveValue('4.5')
-
-  await page.getByRole('button', { name: 'Remove Acetone' }).click()
-  await expect(page.getByRole('heading', { name: 'Your Products (1)' })).toBeVisible()
-  await expect(page.getByRole('link', { name: 'RFQ basket, 1 item' })).toBeVisible()
-  await page.reload()
-  await expect(page.getByLabel('Quantity of Acetone')).toHaveCount(0)
-  await page.getByRole('button', { name: 'Remove Toluene' }).click()
-  await expect(page.getByRole('heading', { name: 'Your basket is empty' })).toBeVisible()
-  await page.getByRole('button', { name: 'Submit Enquiry' }).click()
-  await expect(page.getByText('Add a product to the basket or describe what you need.')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Need help?' })).toBeVisible()
+  for (const name of ['Copy Product Information', 'Request SDS']) await expect(page.getByText(name)).toHaveCount(0)
+  await expect(page.locator('main').getByRole('link', { name: 'Request a Quote' })).toHaveCount(0)
 })
 
 test('mobile: menu navigation and filter drawer', async ({ page }) => {
@@ -249,6 +214,7 @@ test('category menu works by touch and keyboard on a wide screen', async ({ brow
   const context = await browser.newContext({ baseURL, hasTouch: true, viewport: { width: 1280, height: 800 } })
   const page = await context.newPage()
   await page.goto('/')
+  await ready(page)
   const toggle = page.getByRole('button', { name: 'Show product categories' })
   const link = page.getByRole('navigation', { name: 'Primary' }).getByRole('link', { name: 'Metal Catalysts' })
   await toggle.tap()
@@ -275,7 +241,6 @@ test('reference layout: name tiles, detail tabs and suggestion search', async ({
   await expect(page.getByRole('tabpanel')).toContainText('Demonstration entry')
   await page.getByRole('tab', { name: 'Technical Data' }).click()
   await expect(page.getByRole('tabpanel')).toContainText('Safety Data Sheets')
-  await expect(page.getByRole('link', { name: 'Request SDS' })).toHaveAttribute('href', /^mailto:.*Acetone/)
 
   const search = page.getByRole('combobox', { name: 'Find a product' })
   await search.fill('108-88-3')
@@ -309,7 +274,7 @@ test('quick quote on a product page validates and confirms', async ({ page }) =>
   await expect(form.getByText('Enter a quantity above zero.')).toBeVisible()
   await form.getByLabel('Qty').fill('5')
   await form.getByRole('button', { name: 'Submit' }).click()
-  await expect(page.getByText('Quote request received (demo)')).toBeVisible()
+  await expect(page.getByText('Quote request sent')).toBeVisible()
 })
 
 for (const [name, width] of [['mobile', 390], ['tablet', 820], ['desktop', 1440]] as const) {

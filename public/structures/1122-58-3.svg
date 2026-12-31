@@ -1,0 +1,35 @@
+<svg id="mol42" xmlns="http://www.w3.org/2000/svg" version="1.1" width="118px" height="101px" viewBox="258 160 118 101">
+  <style> #mol42 text {font-family: sans-serif;} #mol42 { pointer-events:none; } #mol42 .event  { pointer-events:all; } #mol42 line { stroke-linecap:round; } #mol42 polygon { stroke-linejoin:round; } </style>
+  <text x="335.73" y="202.67" stroke="none" font-size="14" fill="rgb(48,80,248)">N</text>
+  <text x="273.38" y="238.67" stroke="none" font-size="14" fill="rgb(48,80,248)">N</text>
+  <line x1="320" y1="210" x2="299.22" y2="198" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="315.98" y1="211.84" x2="299.63" y2="202.4" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="278.43" y1="210" x2="278.43" y2="227" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="282.03" y1="212.56" x2="282.03" y2="227" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="299.22" y1="246" x2="320" y2="234" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="299.63" y1="241.6" x2="315.98" y2="232.16" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="361.57" y1="210" x2="346.84" y2="201.5" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="340.78" y1="191" x2="340.78" y2="174" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="334.73" y1="201.5" x2="320" y2="210" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="299.22" y1="198" x2="278.43" y2="210" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="284.48" y1="237.5" x2="299.22" y2="246" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="320" y1="210" x2="320" y2="234" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol42:Bond:3" class="event" x1="320" y1="210" x2="299.22" y2="198" stroke-width="8" opacity="0" />
+  <line id="mol42:Bond:5" class="event" x1="278.43" y1="210" x2="278.43" y2="234" stroke-width="8" opacity="0" />
+  <line id="mol42:Bond:7" class="event" x1="299.22" y1="246" x2="320" y2="234" stroke-width="8" opacity="0" />
+  <line id="mol42:Bond:0" class="event" x1="361.57" y1="210" x2="340.78" y2="198" stroke-width="8" opacity="0" />
+  <line id="mol42:Bond:1" class="event" x1="340.78" y1="198" x2="340.78" y2="174" stroke-width="8" opacity="0" />
+  <line id="mol42:Bond:2" class="event" x1="340.78" y1="198" x2="320" y2="210" stroke-width="8" opacity="0" />
+  <line id="mol42:Bond:4" class="event" x1="299.22" y1="198" x2="278.43" y2="210" stroke-width="8" opacity="0" />
+  <line id="mol42:Bond:6" class="event" x1="278.43" y1="234" x2="299.22" y2="246" stroke-width="8" opacity="0" />
+  <line id="mol42:Bond:8" class="event" x1="320" y1="210" x2="320" y2="234" stroke-width="8" opacity="0" />
+  <circle id="mol42:Atom:0" class="event" cx="361.57" cy="210" r="8" opacity="0" />
+  <circle id="mol42:Atom:1" class="event" cx="340.78" cy="198" r="8" opacity="0" />
+  <circle id="mol42:Atom:2" class="event" cx="340.78" cy="174" r="8" opacity="0" />
+  <circle id="mol42:Atom:3" class="event" cx="320" cy="210" r="8" opacity="0" />
+  <circle id="mol42:Atom:4" class="event" cx="299.22" cy="198" r="8" opacity="0" />
+  <circle id="mol42:Atom:5" class="event" cx="278.43" cy="210" r="8" opacity="0" />
+  <circle id="mol42:Atom:6" class="event" cx="278.43" cy="234" r="8" opacity="0" />
+  <circle id="mol42:Atom:7" class="event" cx="299.22" cy="246" r="8" opacity="0" />
+  <circle id="mol42:Atom:8" class="event" cx="320" cy="234" r="8" opacity="0" />
+</svg>

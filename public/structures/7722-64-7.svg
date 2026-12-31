@@ -1,0 +1,27 @@
+<svg id="mol29" xmlns="http://www.w3.org/2000/svg" version="1.1" width="116px" height="79px" viewBox="262 171 116 79">
+  <style> #mol29 text {font-family: sans-serif;} #mol29 { pointer-events:none; } #mol29 .event  { pointer-events:all; } #mol29 line { stroke-linecap:round; } #mol29 polygon { stroke-linejoin:round; } </style>
+  <text x="277.75" y="232.67" stroke="none" font-size="14" fill="rgb(143,64,212)">K</text>
+  <text x="288.08" y="227" stroke="none" font-size="9" fill="rgb(143,64,212)">+</text>
+  <text x="310.57" y="232.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="322.46" y="227" stroke="none" font-size="9" fill="rgb(255,13,13)">-</text>
+  <text x="327.08" y="220.67" stroke="none" font-size="14" fill="rgb(156,122,199)">Mn</text>
+  <text x="352.14" y="232.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="310.57" y="208.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="331.35" y="196.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <line x1="346.62" y1="223.75" x2="350.24" y2="225.84" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="348.42" y1="220.63" x2="352.04" y2="222.72" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="326.98" y1="208.25" x2="323.36" y2="206.16" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="325.18" y1="211.37" x2="321.56" y2="209.28" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="338.6" y1="209" x2="338.6" y2="199" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="335" y1="209" x2="335" y2="199" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol29:Bond:1" class="event" x1="336.8" y1="216" x2="357.58" y2="228" stroke-width="8" opacity="0" />
+  <line id="mol29:Bond:2" class="event" x1="336.8" y1="216" x2="316.02" y2="204" stroke-width="8" opacity="0" />
+  <line id="mol29:Bond:3" class="event" x1="336.8" y1="216" x2="336.8" y2="192" stroke-width="8" opacity="0" />
+  <line id="mol29:Bond:0" class="event" x1="316.02" y1="228" x2="336.8" y2="216" stroke-width="8" opacity="0" />
+  <circle id="mol29:Atom:0" class="event" cx="282.42" cy="228" r="8" opacity="0" />
+  <circle id="mol29:Atom:1" class="event" cx="316.02" cy="228" r="8" opacity="0" />
+  <circle id="mol29:Atom:2" class="event" cx="336.8" cy="216" r="8" opacity="0" />
+  <circle id="mol29:Atom:3" class="event" cx="357.58" cy="228" r="8" opacity="0" />
+  <circle id="mol29:Atom:4" class="event" cx="316.02" cy="204" r="8" opacity="0" />
+  <circle id="mol29:Atom:5" class="event" cx="336.8" cy="192" r="8" opacity="0" />
+</svg>

@@ -1,0 +1,15 @@
+<svg id="mol38" xmlns="http://www.w3.org/2000/svg" version="1.1" width="90px" height="43px" viewBox="275 189 90 43">
+  <style> #mol38 text {font-family: sans-serif;} #mol38 { pointer-events:none; } #mol38 .event  { pointer-events:all; } #mol38 line { stroke-linecap:round; } #mol38 polygon { stroke-linejoin:round; } </style>
+  <text x="290.55" y="214.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="313.38" y="214.67" stroke="none" font-size="14" fill="rgb(182,182,196)">Pt</text>
+  <text x="338.55" y="214.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <line x1="302.45" y1="211.8" x2="312.38" y2="211.8" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="302.45" y1="208.2" x2="312.38" y2="208.2" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="327.62" y1="211.8" x2="337.55" y2="211.8" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="327.62" y1="208.2" x2="337.55" y2="208.2" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol38:Bond:0" class="event" x1="296" y1="210" x2="320" y2="210" stroke-width="8" opacity="0" />
+  <line id="mol38:Bond:1" class="event" x1="320" y1="210" x2="344" y2="210" stroke-width="8" opacity="0" />
+  <circle id="mol38:Atom:0" class="event" cx="296" cy="210" r="8" opacity="0" />
+  <circle id="mol38:Atom:1" class="event" cx="320" cy="210" r="8" opacity="0" />
+  <circle id="mol38:Atom:2" class="event" cx="344" cy="210" r="8" opacity="0" />
+</svg>

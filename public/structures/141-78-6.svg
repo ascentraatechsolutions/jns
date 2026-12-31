@@ -1,0 +1,22 @@
+<svg id="mol17" xmlns="http://www.w3.org/2000/svg" version="1.1" width="118px" height="72px" viewBox="258 178 118 72">
+  <style> #mol17 text {font-family: sans-serif;} #mol17 { pointer-events:none; } #mol17 .event  { pointer-events:all; } #mol17 line { stroke-linecap:round; } #mol17 polygon { stroke-linejoin:round; } </style>
+  <text x="314.55" y="232.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="272.98" y="232.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <line x1="299.22" y1="213.92" x2="283.98" y2="222.72" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="301.02" y1="217.04" x2="285.78" y2="225.84" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="361.57" y1="228" x2="340.78" y2="216" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="340.78" y1="216" x2="326.45" y2="224.28" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="313.55" y1="224.28" x2="299.22" y2="216" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="299.22" y1="216" x2="299.22" y2="192" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol17:Bond:4" class="event" x1="299.22" y1="216" x2="278.43" y2="228" stroke-width="8" opacity="0" />
+  <line id="mol17:Bond:0" class="event" x1="361.57" y1="228" x2="340.78" y2="216" stroke-width="8" opacity="0" />
+  <line id="mol17:Bond:1" class="event" x1="340.78" y1="216" x2="320" y2="228" stroke-width="8" opacity="0" />
+  <line id="mol17:Bond:2" class="event" x1="320" y1="228" x2="299.22" y2="216" stroke-width="8" opacity="0" />
+  <line id="mol17:Bond:3" class="event" x1="299.22" y1="216" x2="299.22" y2="192" stroke-width="8" opacity="0" />
+  <circle id="mol17:Atom:0" class="event" cx="361.57" cy="228" r="8" opacity="0" />
+  <circle id="mol17:Atom:1" class="event" cx="340.78" cy="216" r="8" opacity="0" />
+  <circle id="mol17:Atom:2" class="event" cx="320" cy="228" r="8" opacity="0" />
+  <circle id="mol17:Atom:3" class="event" cx="299.22" cy="216" r="8" opacity="0" />
+  <circle id="mol17:Atom:4" class="event" cx="299.22" cy="192" r="8" opacity="0" />
+  <circle id="mol17:Atom:5" class="event" cx="278.43" cy="228" r="8" opacity="0" />
+</svg>

@@ -1,0 +1,19 @@
+<svg id="mol21" xmlns="http://www.w3.org/2000/svg" version="1.1" width="72px" height="68px" viewBox="287 176 72 68">
+  <style> #mol21 text {font-family: sans-serif;} #mol21 { pointer-events:none; } #mol21 .event  { pointer-events:all; } #mol21 line { stroke-linecap:round; } #mol21 polygon { stroke-linejoin:round; } </style>
+  <text x="333.02" y="214.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <line x1="301.53" y1="198" x2="301.53" y2="222" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="301.53" y1="222" x2="324.36" y2="229.42" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="324.36" y1="229.42" x2="333.38" y2="217" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="333.38" y1="203" x2="324.36" y2="190.58" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="301.53" y1="198" x2="324.36" y2="190.58" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol21:Bond:0" class="event" x1="301.53" y1="198" x2="301.53" y2="222" stroke-width="8" opacity="0" />
+  <line id="mol21:Bond:1" class="event" x1="301.53" y1="222" x2="324.36" y2="229.42" stroke-width="8" opacity="0" />
+  <line id="mol21:Bond:2" class="event" x1="324.36" y1="229.42" x2="338.47" y2="210" stroke-width="8" opacity="0" />
+  <line id="mol21:Bond:3" class="event" x1="338.47" y1="210" x2="324.36" y2="190.58" stroke-width="8" opacity="0" />
+  <line id="mol21:Bond:4" class="event" x1="301.53" y1="198" x2="324.36" y2="190.58" stroke-width="8" opacity="0" />
+  <circle id="mol21:Atom:0" class="event" cx="301.53" cy="198" r="8" opacity="0" />
+  <circle id="mol21:Atom:1" class="event" cx="301.53" cy="222" r="8" opacity="0" />
+  <circle id="mol21:Atom:2" class="event" cx="324.36" cy="229.42" r="8" opacity="0" />
+  <circle id="mol21:Atom:3" class="event" cx="338.47" cy="210" r="8" opacity="0" />
+  <circle id="mol21:Atom:4" class="event" cx="324.36" cy="190.58" r="8" opacity="0" />
+</svg>

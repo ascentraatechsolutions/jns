@@ -1,3 +1,5 @@
+'use client'
+
 import { createContext, useCallback, useContext, useRef, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { CircleCheck } from 'lucide-react'

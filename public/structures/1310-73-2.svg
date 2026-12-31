@@ -1,0 +1,10 @@
+<svg id="mol6" xmlns="http://www.w3.org/2000/svg" version="1.1" width="89px" height="43px" viewBox="276 189 89 43">
+  <style> #mol6 text {font-family: sans-serif;} #mol6 { pointer-events:none; } #mol6 .event  { pointer-events:all; } #mol6 line { stroke-linecap:round; } #mol6 polygon { stroke-linejoin:round; } </style>
+  <text x="291.05" y="214.67" stroke="none" font-size="14" fill="rgb(171,92,242)">Na</text>
+  <text x="309.95" y="209" stroke="none" font-size="9" fill="rgb(171,92,242)">+</text>
+  <text x="334.55" y="214.67" stroke="none" font-size="14" fill="rgb(255,13,13)">O</text>
+  <text x="346.45" y="209" stroke="none" font-size="9" fill="rgb(255,13,13)">-</text>
+  <text x="324.45" y="214.67" stroke="none" font-size="14" fill="rgb(255,13,13)">H</text>
+  <circle id="mol6:Atom:0" class="event" cx="300" cy="210" r="8" opacity="0" />
+  <circle id="mol6:Atom:1" class="event" cx="340" cy="210" r="8" opacity="0" />
+</svg>

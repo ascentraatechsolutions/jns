@@ -1,5 +1,5 @@
 import { ChevronRight } from 'lucide-react'
-import { Link } from 'react-router-dom'
+import Link from 'next/link'
 
 export default function Breadcrumbs({ items, light }: { items: { label: string; to?: string }[]; light?: boolean }) {
   return (
@@ -8,7 +8,7 @@ export default function Breadcrumbs({ items, light }: { items: { label: string; 
         {[{ label: 'Home', to: '/' }, ...items].map((item, i) => (
           <li key={item.label} className="flex items-center gap-1.5">
             {i > 0 && <ChevronRight className="size-3.5" aria-hidden />}
-            {item.to ? <Link to={item.to} className={light ? 'hover:text-white' : 'hover:text-brand'}>{item.label}</Link> : <span aria-current="page" className={light ? 'text-white' : 'text-navy'}>{item.label}</span>}
+            {item.to ? <Link href={item.to} className={light ? 'hover:text-white' : 'hover:text-brand'}>{item.label}</Link> : <span aria-current="page" className={light ? 'text-white' : 'text-navy'}>{item.label}</span>}
           </li>
         ))}
       </ol>

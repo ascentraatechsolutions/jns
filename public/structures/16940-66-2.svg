@@ -1,0 +1,11 @@
+<svg id="mol31" xmlns="http://www.w3.org/2000/svg" version="1.1" width="88px" height="45px" viewBox="276 189 88 45">
+  <style> #mol31 text {font-family: sans-serif;} #mol31 { pointer-events:none; } #mol31 .event  { pointer-events:all; } #mol31 line { stroke-linecap:round; } #mol31 polygon { stroke-linejoin:round; } </style>
+  <text x="291.05" y="214.67" stroke="none" font-size="14" fill="rgb(171,92,242)">Na</text>
+  <text x="309.95" y="209" stroke="none" font-size="9" fill="rgb(171,92,242)">+</text>
+  <text x="335.33" y="214.67" stroke="none" font-size="14" fill="rgb(224,159,159)">B</text>
+  <text x="345.67" y="209" stroke="none" font-size="9" fill="rgb(224,159,159)">-</text>
+  <text x="330.33" y="218" stroke="none" font-size="9" fill="rgb(224,159,159)">4</text>
+  <text x="320.22" y="214.67" stroke="none" font-size="14" fill="rgb(224,159,159)">H</text>
+  <circle id="mol31:Atom:0" class="event" cx="300" cy="210" r="8" opacity="0" />
+  <circle id="mol31:Atom:1" class="event" cx="340" cy="210" r="8" opacity="0" />
+</svg>

@@ -1,0 +1,21 @@
+<svg id="mol40" xmlns="http://www.w3.org/2000/svg" version="1.1" width="122px" height="82px" viewBox="259 169 122 82">
+  <style> #mol40 text {font-family: sans-serif;} #mol40 { pointer-events:none; } #mol40 .event  { pointer-events:all; } #mol40 line { stroke-linecap:round; } #mol40 polygon { stroke-linejoin:round; } </style>
+  <text x="274.34" y="214.67" stroke="none" font-size="14" fill="rgb(148,0,148)">PPh3</text>
+  <text x="311.44" y="214.67" stroke="none" font-size="14" fill="rgb(0,105,133)">Pd</text>
+  <text x="331.42" y="214.67" stroke="none" font-size="14" fill="rgb(148,0,148)">PPh3</text>
+  <text x="302.88" y="195.21" stroke="none" font-size="14" fill="rgb(148,0,148)">PPh3</text>
+  <text x="302.88" y="234.13" stroke="none" font-size="14" fill="rgb(148,0,148)">PPh3</text>
+  <line x1="309.58" y1="210" x2="310.44" y2="210" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="329.56" y1="210" x2="330.42" y2="210" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="320" y1="203" x2="320" y2="197.54" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line x1="320" y1="217" x2="320" y2="222.46" stroke="rgb(0,0,0)" stroke-width="1.44" />
+  <line id="mol40:Bond:0" class="event" x1="291.46" y1="210" x2="320" y2="210" stroke-width="8" opacity="0" />
+  <line id="mol40:Bond:1" class="event" x1="320" y1="210" x2="348.54" y2="210" stroke-width="8" opacity="0" />
+  <line id="mol40:Bond:2" class="event" x1="320" y1="210" x2="320" y2="190.54" stroke-width="8" opacity="0" />
+  <line id="mol40:Bond:3" class="event" x1="320" y1="210" x2="320" y2="229.46" stroke-width="8" opacity="0" />
+  <circle id="mol40:Atom:0" class="event" cx="291.46" cy="210" r="8" opacity="0" />
+  <circle id="mol40:Atom:1" class="event" cx="320" cy="210" r="8" opacity="0" />
+  <circle id="mol40:Atom:2" class="event" cx="348.54" cy="210" r="8" opacity="0" />
+  <circle id="mol40:Atom:3" class="event" cx="320" cy="190.54" r="8" opacity="0" />
+  <circle id="mol40:Atom:4" class="event" cx="320" cy="229.46" r="8" opacity="0" />
+</svg>

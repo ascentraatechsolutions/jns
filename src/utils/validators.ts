@@ -19,3 +19,11 @@ export function resumeError(file: { name: string; size: number } | null) {
   if (file.size > RESUME_MAX_BYTES) return 'Resume must be 5 MB or smaller.'
   return ''
 }
+
+/** A CAS number carries a check digit, which catches most typing mistakes. */
+export function casError(value: string) {
+  if (!/^\d{2,7}-\d{2}-\d$/.test(value)) return 'Use the CAS format, such as 67-64-1.'
+  const digits = value.replace(/-/g, '')
+  const sum = [...digits.slice(0, -1)].reverse().reduce((total, d, i) => total + Number(d) * (i + 1), 0)
+  return sum % 10 === Number(digits.at(-1)) ? '' : 'That CAS number has a wrong check digit. Please re-check it.'
+}

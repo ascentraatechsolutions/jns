@@ -24,5 +24,7 @@ export interface Product {
   availabilityStatus?: 'In Stock' | 'Made to Order'
   technicalDocuments?: TechnicalDocument[]
   featured?: boolean
+  /** Address of the structure picture shown under the formula. */
+  image?: string
   relatedProductIds?: string[]
 }

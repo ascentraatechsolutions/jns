@@ -1,10 +1,10 @@
 import { Fragment } from 'react'
 import { ArrowRight } from 'lucide-react'
-import { Link } from 'react-router-dom'
+import Link from 'next/link'
 import { categoryName } from '../../data/categories'
 import type { Product } from '../../data/types'
-import { AddToRfq, AddToRfqIcon, StockStatus } from './ProductActions'
-import MoleculeTile from './MoleculeTile'
+import { StockStatus } from './ProductActions'
+import CardVisual from './CardVisual'
 import { Highlight } from './Text'
 
 function Facts({ product, term }: { product: Product; term: string }) {
@@ -37,16 +37,15 @@ export function CatalogueCard({ product, term = '' }: { product: Product; term?:
     ['Inv. Status', product.availabilityStatus ?? 'Enquire'],
   ].filter(([, v]) => v) as [string, string][]
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-md border border-brand-dark bg-white transition-shadow hover:shadow-lift">
+    <article data-tilt className="card card-hover group flex h-full flex-col overflow-hidden !border-brand-dark">
       <div className="relative">
-        <Link to={href} tabIndex={-1} aria-hidden>
-          <MoleculeTile product={product} className="h-44 !bg-light" />
+        <Link href={href} tabIndex={-1} aria-hidden>
+          <CardVisual product={product} className="h-44" />
         </Link>
-        <div className="absolute top-2 right-2"><AddToRfqIcon product={product} /></div>
       </div>
-      <div className="flex-1 bg-brand-dark p-4 text-white">
+      <div className="flex-1 bg-gradient-to-br from-brand-dark via-[#06508c] to-[#063a66] p-4 text-white">
         <h3 className="!text-base !text-white [overflow-wrap:anywhere]">
-          <Link to={href} className="hover:underline"><Highlight text={product.name} term={term} /></Link>
+          <Link href={href} className="hover:underline"><Highlight text={product.name} term={term} /></Link>
         </h3>
         <dl className="mt-3 grid grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-0.5 text-[0.8125rem]">
           {facts.map(([label, value]) => (
@@ -56,7 +55,7 @@ export function CatalogueCard({ product, term = '' }: { product: Product; term?:
             </Fragment>
           ))}
         </dl>
-        <Link to={href} className="mt-4 inline-flex min-h-9 items-center gap-1.5 text-[0.8125rem] font-bold underline underline-offset-4">View Details<span className="sr-only"> of {product.name}</span><ArrowRight className="size-3.5" aria-hidden /></Link>
+        <Link href={href} className="mt-4 inline-flex min-h-9 items-center gap-1.5 text-[0.8125rem] font-bold underline underline-offset-4">View Details<span className="sr-only"> of {product.name}</span><ArrowRight className="size-3.5" aria-hidden /></Link>
       </div>
     </article>
   )
@@ -68,16 +67,16 @@ export default function ProductCard({ product, layout = 'grid', term = '' }: { p
   const list = layout === 'list'
   const title = (
     <h3 className="!text-[1.075rem] [overflow-wrap:anywhere]">
-      <Link to={href} className="transition-colors hover:text-brand"><Highlight text={product.name} term={term} /></Link>
+      <Link href={href} className="transition-colors hover:text-brand"><Highlight text={product.name} term={term} /></Link>
     </h3>
   )
   const category = <p className="text-[0.6875rem] font-extrabold tracking-[0.08em] text-brand uppercase">{categoryName(product.category)}</p>
-  const view = <Link to={href} className="btn btn-outline btn-sm flex-1 whitespace-nowrap">View Details <ArrowRight className="size-3.5" aria-hidden /></Link>
+  const view = <Link href={href} className="btn btn-outline btn-sm flex-1 whitespace-nowrap">View Details <ArrowRight className="size-3.5" aria-hidden /></Link>
 
   if (list) {
     return (
       <article className="card card-hover group flex flex-col overflow-hidden @xl:flex-row">
-        <MoleculeTile product={product} className="h-20 border-b border-line @xl:h-auto @xl:w-32 @xl:shrink-0 @xl:border-r @xl:border-b-0" />
+        <CardVisual product={product} formula={false} className="h-28 border-b border-line @xl:h-auto @xl:w-32 @xl:shrink-0 @xl:border-r @xl:border-b-0" />
         <div className="min-w-0 flex-1 p-4 sm:px-5">
           {category}
           <div className="mt-1">{title}</div>
@@ -88,7 +87,6 @@ export default function ProductCard({ product, layout = 'grid', term = '' }: { p
           <p className="text-xs font-semibold text-muted">Availability <span className="ml-1"><StockStatus product={product} /></span></p>
           <div className="flex gap-2 @xl:flex-col">
             {view}
-            <AddToRfq product={product} small className="flex-1 whitespace-nowrap" />
           </div>
         </div>
       </article>
@@ -96,16 +94,17 @@ export default function ProductCard({ product, layout = 'grid', term = '' }: { p
   }
 
   return (
-    <article className="card card-hover group flex h-full flex-col overflow-hidden">
-      <MoleculeTile product={product} className="h-24 border-b border-line" />
+    <article data-tilt className="card card-hover group flex h-full flex-col overflow-hidden !rounded-2xl">
+      <Link href={href} tabIndex={-1} aria-hidden>
+        <CardVisual product={product} className="h-48 border-b border-line" />
+      </Link>
       <div className="flex flex-1 flex-col p-4">
         <div className="flex items-start justify-between gap-2">{category}<StockStatus product={product} /></div>
         <div className="mt-2">{title}</div>
         {product.description && <p className="mt-1.5 mb-3 line-clamp-2 text-sm [overflow-wrap:anywhere]">{product.description}</p>}
-        <div className="mt-auto mb-4 border-t border-line pt-3"><Facts product={product} term={term} /></div>
-        <div className="flex flex-wrap gap-2">
+        <div className="mt-auto mb-4 rounded-xl bg-light p-3 [&>dl]:grid-cols-2 [&>dl>div]:flex-col [&>dl>div]:gap-0"><Facts product={product} term={term} /></div>
+        <div className="flex flex-wrap gap-2 [&>a]:hover:border-brand-dark [&>a]:hover:bg-brand-dark [&>a]:hover:text-white">
           {view}
-          <AddToRfq product={product} small className="flex-1 whitespace-nowrap" />
         </div>
       </div>
     </article>

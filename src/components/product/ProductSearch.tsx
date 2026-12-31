@@ -1,7 +1,7 @@
 import { useId, useState, type FormEvent, type KeyboardEvent } from 'react'
 import { Search } from 'lucide-react'
-import { useNavigate } from 'react-router-dom'
-import { products } from '../../data/products'
+import { useRouter } from 'next/navigation'
+import { useCatalogue } from '../../data/catalogue'
 import { matchesSearch, sortProducts } from '../../utils/productFilters'
 
 /** Search with suggestions, for jumping straight to a product. */
@@ -9,7 +9,8 @@ export default function ProductSearch({ className = '' }: { className?: string }
   const [term, setTerm] = useState('')
   const [open, setOpen] = useState(false)
   const [active, setActive] = useState(-1)
-  const navigate = useNavigate()
+  const router = useRouter()
+  const { products } = useCatalogue()
   const id = useId()
   const matches = term.trim() ? sortProducts(products.filter((p) => matchesSearch(p, term)), 'name-asc').slice(0, 6) : []
   const shown = open && matches.length > 0
@@ -17,13 +18,13 @@ export default function ProductSearch({ className = '' }: { className?: string }
   const go = (slug: string) => {
     setOpen(false)
     setTerm('')
-    navigate(`/products/${slug}`)
+    router.push(`/products/${slug}`)
   }
   const submit = (e: FormEvent) => {
     e.preventDefault()
     const chosen = shown ? matches[active] : undefined
     if (chosen) go(chosen.slug)
-    else if (term.trim()) navigate(`/products?q=${encodeURIComponent(term.trim())}`)
+    else if (term.trim()) router.push(`/products?q=${encodeURIComponent(term.trim())}`)
   }
   const onKeyDown = (e: KeyboardEvent) => {
     if (e.key === 'Escape') setOpen(false)
